@@ -17,31 +17,31 @@ Current Minecraft Version: **1.26.4 (26.4)**
 | Mod                                                                                    | 26.1 | 26.2 | 26.3 | 26.4 |
 | -------------------------------------------------------------------------------------- | :-----: | :-----: | :-----: | :-----: |
 | [Adventure Bags (Loot Bags)](https://modrinth.com/mod/adventure-bags)                  | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Area Sign Alerts](https://modrinth.com/mod/area-sign-alerts)                          | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Area Sign Alerts](https://modrinth.com/mod/area-sign-alerts)                          | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Brrrrock (Yeeterite)](https://modrinth.com/mod/yeeterite)                             | ✖️ | ✖️ | ✖️ | 🛠️ |
 | [Brrrrock+ (Yeeterite Extras)](https://modrinth.com/mod/yeeterite-extras)              | ✖️ | ✖️ | ✖️ | 🛠️ |
 | [CottageCraft Axolotls](https://modrinth.com/mod/cottagecraft-axolotls)                | ✖️ | ✖️ | ✖️ | 🛠️ |
 | [CottageCraft Blocks](https://modrinth.com/mod/cottagecraft-mod)                       | ✖️ | ✖️ | ✖️ | ✔️ |
 | [CottageCraft Festive Easter Eggs](https://modrinth.com/mod/cottagecraft-festive-eggs) | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Explosive Party](https://modrinth.com/mod/explosive-party)                            | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [FOV Toggle](https://modrinth.com/mod/fov-toggle)                                      | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Glass Carpet](https://modrinth.com/mod/glass-carpet)                                  | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Explosive Party](https://modrinth.com/mod/explosive-party)                            | ✖️ | ✖️ | ✖️ | ✔️ |
+| [FOV Toggle](https://modrinth.com/mod/fov-toggle)                                      | ✖️ | ✖️ | ✖️ | ✔️ |
+| [Glass Carpet](https://modrinth.com/mod/glass-carpet)                                  | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Hopper The Hedgehog](https://modrinth.com/mod/hopper-the-hedgehog)                    | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Le Sieve](https://modrinth.com/mod/le-sieve)                                          | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Loom GUI Remastered](https://modrinth.com/mod/loom-gui-remastered)                    | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Loom GUI Remastered](https://modrinth.com/mod/loom-gui-remastered)                    | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Modern Advancement Screen](https://modrinth.com/mod/modern-advancement-screen)        | ✖️ | ✖️ | ✖️ | ✔️ |
-| [Note Block Tuner](https://modrinth.com/mod/note-block-tuner)                          | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Party Cacti](https://modrinth.com/mod/party-cacti)                                    | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Party Flames](https://modrinth.com/mod/party-flames)                                  | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Party Spores](https://modrinth.com/mod/party-spores)                                  | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Quit Minigame](https://modrinth.com/mod/quit-minigame)                                | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Note Block Tuner](https://modrinth.com/mod/note-block-tuner)                          | ✖️ | ✖️ | ✖️ | ✔️ |
+| [Party Cacti](https://modrinth.com/mod/party-cacti)                                    | ✖️ | ✖️ | ✖️ | ✔️ |
+| [Party Flames](https://modrinth.com/mod/party-flames)                                  | ✖️ | ✖️ | ✖️ | ✔️ |
+| [Party Spores](https://modrinth.com/mod/party-spores)                                  | ✖️ | ✖️ | ✖️ | ✔️ |
+| [Quit Minigame](https://modrinth.com/mod/quit-minigame)                                | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Smelter The Hedgehog](https://modrinth.com/mod/smelter-the-hedgehog)                  | ✖️ | ✖️ | ✖️ | ✔️ |
 | [SpongeSucc (Lava Sponge)](https://modrinth.com/mod/spongesucc)                        | ✖️ | ✖️ | ✖️ | 🛠️ |
 | [Stacks Are Stacks](https://modrinth.com/mod/stacks-are-stacks)                        | ✖️ | ✖️ | ✖️ | ✔️ |
-| [Stacks Are Gone?](https://modrinth.com/mod/stacks-are-gone)                           | ❌ | ❌ | ✖️ | ✔️ |
+| [Stacks Are Gone?](https://modrinth.com/mod/stacks-are-gone)                           | ❌ | ✖️ | ✖️ | ✔️ |
 | [Stonecutter GUI Remastered](https://modrinth.com/mod/stonecutter-gui-remastered)      | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Totem Party Popper](https://modrinth.com/mod/totem-party-popper)                      | ✖️ | ✖️ | ✖️ | ✔️ |
-| [WhereWaterGo](https://modrinth.com/mod/wwg)                                           | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [WhereWaterGo](https://modrinth.com/mod/wwg)                                           | ✖️ | ✖️ | ✖️ | ✔️ |
 
 ### Outdated Versions
 Any version not listed above is too old and you should stop using it.

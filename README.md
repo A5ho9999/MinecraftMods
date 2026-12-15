@@ -18,11 +18,11 @@ Current Minecraft Version: **1.26.4 (26.4)**
 | -------------------------------------------------------------------------------------- | :-----: | :-----: | :-----: | :-----: |
 | [Adventure Bags (Loot Bags)](https://modrinth.com/mod/adventure-bags)                  | ✖️ | ✖️ | ✖️ | 🛠️ |
 | [Area Sign Alerts](https://modrinth.com/mod/area-sign-alerts)                          | ✖️ | ✖️ | ✖️ | ✔️ |
-| [Brrrrock (Yeeterite)](https://modrinth.com/mod/yeeterite)                             | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [Brrrrock+ (Yeeterite Extras)](https://modrinth.com/mod/yeeterite-extras)              | ✖️ | ✖️ | ✖️ | 🛠️ |
-| [CottageCraft Axolotls](https://modrinth.com/mod/cottagecraft-axolotls)                | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Brrrrock (Yeeterite)](https://modrinth.com/mod/yeeterite)                             | ✖️ | ✖️ | ✖️ | ✔️ |
+| [Brrrrock+ (Yeeterite Extras)](https://modrinth.com/mod/yeeterite-extras)              | ✖️ | ✖️ | ✖️ | ✔️ |
+| [CottageCraft Axolotls](https://modrinth.com/mod/cottagecraft-axolotls)                | ✖️ | ✖️ | ✖️ | ✔️ |
 | [CottageCraft Blocks](https://modrinth.com/mod/cottagecraft-mod)                       | ✖️ | ✖️ | ✖️ | ✔️ |
-| [CottageCraft Festive Easter Eggs](https://modrinth.com/mod/cottagecraft-festive-eggs) | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [CottageCraft Festive Easter Eggs](https://modrinth.com/mod/cottagecraft-festive-eggs) | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Explosive Party](https://modrinth.com/mod/explosive-party)                            | ✖️ | ✖️ | ✖️ | ✔️ |
 | [FOV Toggle](https://modrinth.com/mod/fov-toggle)                                      | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Glass Carpet](https://modrinth.com/mod/glass-carpet)                                  | ✖️ | ✖️ | ✖️ | ✔️ |
@@ -36,7 +36,7 @@ Current Minecraft Version: **1.26.4 (26.4)**
 | [Party Spores](https://modrinth.com/mod/party-spores)                                  | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Quit Minigame](https://modrinth.com/mod/quit-minigame)                                | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Smelter The Hedgehog](https://modrinth.com/mod/smelter-the-hedgehog)                  | ✖️ | ✖️ | ✖️ | ✔️ |
-| [SpongeSucc (Lava Sponge)](https://modrinth.com/mod/spongesucc)                        | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [SpongeSucc (Lava Sponge)](https://modrinth.com/mod/spongesucc)                        | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Stacks Are Stacks](https://modrinth.com/mod/stacks-are-stacks)                        | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Stacks Are Gone?](https://modrinth.com/mod/stacks-are-gone)                           | ❌ | ✖️ | ✖️ | ✔️ |
 | [Stonecutter GUI Remastered](https://modrinth.com/mod/stonecutter-gui-remastered)      | ✖️ | ✖️ | ✖️ | ✔️ |

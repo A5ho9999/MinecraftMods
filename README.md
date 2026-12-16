@@ -16,7 +16,7 @@ Current Minecraft Version: **1.26.4 (26.4)**
 
 | Mod                                                                                    | 26.1 | 26.2 | 26.3 | 26.4 |
 | -------------------------------------------------------------------------------------- | :-----: | :-----: | :-----: | :-----: |
-| [Adventure Bags (Loot Bags)](https://modrinth.com/mod/adventure-bags)                  | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Adventure Bags (Loot Bags)](https://modrinth.com/mod/adventure-bags)                  | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Area Sign Alerts](https://modrinth.com/mod/area-sign-alerts)                          | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Brrrrock (Yeeterite)](https://modrinth.com/mod/yeeterite)                             | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Brrrrock+ (Yeeterite Extras)](https://modrinth.com/mod/yeeterite-extras)              | ✖️ | ✖️ | ✖️ | ✔️ |
@@ -27,7 +27,7 @@ Current Minecraft Version: **1.26.4 (26.4)**
 | [FOV Toggle](https://modrinth.com/mod/fov-toggle)                                      | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Glass Carpet](https://modrinth.com/mod/glass-carpet)                                  | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Hopper The Hedgehog](https://modrinth.com/mod/hopper-the-hedgehog)                    | ✖️ | ✖️ | ✖️ | ✔️ |
-| [Le Sieve](https://modrinth.com/mod/le-sieve)                                          | ✖️ | ✖️ | ✖️ | 🛠️ |
+| [Le Sieve](https://modrinth.com/mod/le-sieve)                                          | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Loom GUI Remastered](https://modrinth.com/mod/loom-gui-remastered)                    | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Modern Advancement Screen](https://modrinth.com/mod/modern-advancement-screen)        | ✖️ | ✖️ | ✖️ | ✔️ |
 | [Note Block Tuner](https://modrinth.com/mod/note-block-tuner)                          | ✖️ | ✖️ | ✖️ | ✔️ |
